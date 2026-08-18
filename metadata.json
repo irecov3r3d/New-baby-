@@ -1,0 +1,6 @@
+{
+  "name": "New Life Product Engine",
+  "description": "An autonomous creator engine generating ready-to-list digital products for the pregnancy, birth, and new beginnings market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
